@@ -1,0 +1,32 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{EAC2DBF9-0108-4F1B-A97F-A0D56447A3A7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FundosContaOrdem.Api", "src\FundosContaOrdem.Api\FundosContaOrdem.Api.csproj", "{93824E08-6072-40F6-AEAD-A0A0D1370A0F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{FFB59660-2C10-4AF0-B4A7-8B1FA641D1DA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FundosContaOrdem.Tests", "tests\FundosContaOrdem.Tests\FundosContaOrdem.Tests.csproj", "{8EC683F8-5479-4712-AD8C-6ABADC58C50B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{93824E08-6072-40F6-AEAD-A0A0D1370A0F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{93824E08-6072-40F6-AEAD-A0A0D1370A0F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{93824E08-6072-40F6-AEAD-A0A0D1370A0F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{93824E08-6072-40F6-AEAD-A0A0D1370A0F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8EC683F8-5479-4712-AD8C-6ABADC58C50B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8EC683F8-5479-4712-AD8C-6ABADC58C50B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8EC683F8-5479-4712-AD8C-6ABADC58C50B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8EC683F8-5479-4712-AD8C-6ABADC58C50B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{93824E08-6072-40F6-AEAD-A0A0D1370A0F} = {EAC2DBF9-0108-4F1B-A97F-A0D56447A3A7}
+		{8EC683F8-5479-4712-AD8C-6ABADC58C50B} = {FFB59660-2C10-4AF0-B4A7-8B1FA641D1DA}
+	EndGlobalSection
+EndGlobal
