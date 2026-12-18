@@ -9,19 +9,19 @@ jobs:
   build-and-test:
     runs-on: ubuntu-latest
     steps:
-		 name: Checkout
-     uses: actions/checkout@v4
+      - name: Checkout
+        uses: actions/checkout@v4
 
-		 name: Setup .NET 8
+      - name: Setup .NET 8
         uses: actions/setup-dotnet@v4
         with:
           dotnet-version: "8.0.x"
 
-		  name: Restore
+      - name: Restore
         run: dotnet restore FundosContaOrdem.sln
 
-		 name: Build
+      - name: Build
         run: dotnet build FundosContaOrdem.sln --configuration Release --no-restore
 
-		  name: Test
+      - name: Test
         run: dotnet test FundosContaOrdem.sln --configuration Release --no-build
